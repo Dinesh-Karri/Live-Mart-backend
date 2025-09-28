@@ -1,0 +1,17 @@
+# Ignore Python virtual environment
+venv/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore database, logs, and system files
+*.db
+*.log
+.DS_Store
+
+# Ignore IDE/editor settings
+.idea/
+.vscode/
